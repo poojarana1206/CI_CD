@@ -1,0 +1,17 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+    <listeners>
+        <listener class-name="FrameWorkLearning.TestComponent.Listeners"></listener>
+    </listeners>
+
+    <test name="Test">
+
+        <classes>
+            <class name="StandAlonePage.EndToEndTesting"></class>
+            <class name="FrameWorkLearning.TestComponent.ErrorValidation"></class>
+
+        </classes>
+
+    </test>
+
+</suite>
